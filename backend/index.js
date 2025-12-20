@@ -8,14 +8,7 @@ import groupRoute from "./route/group.route.js"
 import expenseRoute from "./route/expense.route.js"
 
 const app = express()
-app.use(
-  cors({
-    origin: process.env.FRONTEND_URL,
-    credentials: true,
-    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
-    allowedHeaders: ["Content-Type", "Authorization"]
-  })
-)
+app.use(cors())
 app.use(express.json())
 
 dotenv.config()
